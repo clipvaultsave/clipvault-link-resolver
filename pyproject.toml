@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipvault-link-resolver"
+version = "1.0.1"
+description = "Free open-source CLI by ClipVault — resolve public video links from 38 platforms via the ClipVault API"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "ClipVault" }]
+keywords = ["clipvault", "video", "tiktok", "douyin", "subtitles", "api", "cli", "mcp"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://clipvaultsave.com"
+API = "https://clipvaultsave.com/api"
+Repository = "https://github.com/clipvaultsave/clipvault-link-resolver"
+
+[project.scripts]
+clipvault-resolve = "clipvault_link_resolver.cli:main"
+
+[tool.setuptools]
+packages = ["clipvault_link_resolver"]

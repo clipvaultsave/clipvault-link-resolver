@@ -9,15 +9,21 @@ Paste a TikTok / Douyin / YouTube / Instagram / X / Bilibili / Xiaohongshu / sho
 ## Quick start
 
 ```bash
-git clone https://github.com/clipvaultsave/clipvault-link-resolver
-cd clipvault-link-resolver
+pip install git+https://github.com/clipvaultsave/clipvault-link-resolver
 export CLIPVAULT_API_KEY=your_free_key   # free key: https://clipvaultsave.com/api
 
-python3 -m clipvault_link_resolver.cli "https://www.tiktok.com/@user/video/123456"
-python3 -m clipvault_link_resolver.cli --file examples/links.txt --format csv -o out.csv
+clipvault-resolve "https://www.tiktok.com/@user/video/123456"
+clipvault-resolve --file links.txt --format csv -o out.csv
 ```
 
-No dependencies — Python 3.8+ standard library only.
+No dependencies — Python 3.8+ standard library only. Prefer no install? `git clone` the repo and run `python3 -m clipvault_link_resolver.cli ...` instead.
+
+Try the offline part first, no key needed:
+
+```bash
+$ clipvault-resolve --extract-only "看看 https://v.douyin.com/abc/ 好"
+https://v.douyin.com/abc/
+```
 
 ## Free tier
 
